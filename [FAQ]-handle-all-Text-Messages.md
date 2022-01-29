@@ -13,8 +13,3 @@ async def foo(msg: Message):
 
 bot.client.register(MessageTypes.TEXT, foo)
 ```
-to register image messages handler, call register() with MessageTypes.IMAGE as 1st argument
-
-for other types message(AUDIO/VEDIO...), it's the same
-
----
