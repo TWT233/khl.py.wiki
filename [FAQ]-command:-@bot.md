@@ -8,9 +8,7 @@ async def mention(m: Message, b: Bot, arg: str):
 
 trigger this command by: ``@{your bot}[arg]``
 
-## Mention
-
-there is a flaw in this command: you can also trigger this command by: `@{somebody else} @{your bot}`
+Mention: there is a flaw in this command: you can also trigger this command by: `@{somebody else} @{your bot}`
 
 # Explain
 
