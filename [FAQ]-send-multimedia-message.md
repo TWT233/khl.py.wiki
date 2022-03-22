@@ -14,6 +14,6 @@ when send/reply IMG/VIDEO/AUDIO etc. multimedia message, the content should be f
 ```py
 @bot.command()
 async def foo(m: Message, b: Bot):
-    url = await b.create_asset(open('/path/to/your/file'))
+    url = await b.create_asset(open('/path/to/your/file', 'rb'))
     await m.reply(url, type=MessageTypes.IMG)
 ```
