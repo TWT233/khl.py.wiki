@@ -1,8 +1,7 @@
 # TL; DR
 
-1. change default prefix('/') -> '.' & '。'
+1. change prefix from '/'(this is default prefix) -> '.' & '。'
 
-declare command with prefix defined in command():
 ```py
 @bot.command(prefix=['.', '。'])
 async def foo(msg: Message):
@@ -16,7 +15,7 @@ async def new_prefix(b: Bot, *prefixes: str):
     b.command.update_prefixes(*prefixes)
 ```
 
-3. change prefix in runtime(single command):
+3. change prefix in runtime(only affect the command named `name`):
 ```py
 @bot.command()
 async def new_prefix(b: Bot, name: str, *prefixes: str):
