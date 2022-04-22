@@ -8,7 +8,7 @@ async def dice(m: Message, _: Bot, n: int, maxi: int):
     # you got [11, 4]
 ```
 
-# how capturing behaviors
+# custom additional params
 
 likes normal command, regex command accepts custom additional params
 
