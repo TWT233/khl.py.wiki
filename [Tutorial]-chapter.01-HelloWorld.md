@@ -4,7 +4,7 @@
 
 # 跑代码
 
-样例代码已经写好了，就是这个文件夹中的 `ex01.py`，我们先下载一下代码：
+样例代码已经写好了，放在 [`example/ex01_helloworld/ex01.py`](https://github.com/TWT233/khl.py/blob/main/example/ex01_helloworld/ex01.py)，我们先下载一下代码：
 
 ```shell
 github clone https://github.com/TWT233/khl.py.git
