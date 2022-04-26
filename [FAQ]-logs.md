@@ -13,7 +13,6 @@ import logging
 logging.basicConfig(level='DEBUG')
 ```
 
-
 # log to file
 
 1. move all log to file, not preserve console log
