@@ -10,7 +10,7 @@ async def foo(msg: Message):
 
 2. change prefix globally:
 ```py
-bot.command.update_prefixes(['.', '。'])
+bot.command.update_prefixes('.', '。')
 ```
 
 insert this snippet after all command were registered(typically before `bot.run()`)
