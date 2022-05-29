@@ -8,21 +8,15 @@ async def foo(msg: Message):
     ...
 ```
 
-2. change prefix in runtime(global):
+2. change prefix globally:
 ```py
-@bot.command()
-async def new_prefix(b: Bot, *prefixes: str):
-    b.command.update_prefixes(*prefixes)
+bot.command.update_prefixes(['.', '。'])
 ```
 
-3. change prefix in runtime(only affect the command named `name`):
-```py
-@bot.command()
-async def new_prefix(b: Bot, name: str, *prefixes: str):
-    lexer = b.command.get(name).lexer
-    if isinstance(lexer, DefaultLexer):
-        lexer.prefixes = set(prefixes)
-```
+insert this snippet after all command were registered(typically before `bot.run()`)
+
+besides, `update_prefixes()` can be called in command
+
 ---
 
 prefixes in khl.py command are specific to those Commands with DefaultLexer
