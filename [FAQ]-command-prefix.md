@@ -3,7 +3,7 @@
 1. change prefix from '/'(this is default prefix) -> '.' & '。'
 
 ```py
-@bot.command(prefix=['.', '。'])
+@bot.command(prefixes=['.', '。'])
 async def foo(msg: Message):
     ...
 ```
