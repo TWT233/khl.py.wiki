@@ -86,7 +86,7 @@ INFO:khl.bot.command:command hello was triggered by msg: /hello
 from khl import Bot, Message
 
 # 新建机器人，token 就是机器人的身份凭证
-bot = Bot(token='1/MTAwMDk=/Ejx6erC9Fo7C6JfuwkZ1iw==')
+bot = Bot(token='xxxxxxxxxxxxxxxxxxxxxxxxx')
 
 
 # 注册指令
