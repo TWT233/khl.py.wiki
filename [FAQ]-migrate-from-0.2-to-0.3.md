@@ -42,3 +42,9 @@ some methods' name changed:
 |list_game|fetch_game_list|
 |create_game|register_game|
 |delete_game|unregister_game|
+
+## why
+
+for semantic unification: `fetch` means communicates with khl server and get data from khl server
+
+for disambiguating: `create_game` can be explained as make a game rather than register a game process on khl, `delete_game` is in the same
