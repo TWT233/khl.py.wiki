@@ -38,5 +38,7 @@ some methods' name changed:
 
 |v0.2.x|v0.3.x|
 |---|---|
+|list_guild|fetch_guild_list|
+|list_game|fetch_game_list|
 |create_game|register_game|
 |delete_game|unregister_game|
