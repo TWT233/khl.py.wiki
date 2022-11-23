@@ -1,3 +1,24 @@
+for python>=3.7:
+```py
+import asyncio
+
+from khl import Bot
+
+bot1 = Bot('token')
+bot2 = Bot('token')
+bot3 = Bot('token')
+
+
+async def main():
+    await asyncio.gather(bot1.start(), bot2.start(), bot3.start())
+
+
+asyncio.run(main())
+```
+
+---
+
+for python 3.6:
 ```py
 import asyncio
 
