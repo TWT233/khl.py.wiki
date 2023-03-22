@@ -1,4 +1,4 @@
-for python>=3.7:
+for python>=3.10:
 ```py
 import asyncio
 
@@ -18,7 +18,7 @@ asyncio.run(main())
 
 ---
 
-for python 3.6:
+for python<3.10:
 ```py
 import asyncio
 
