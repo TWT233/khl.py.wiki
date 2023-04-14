@@ -4,7 +4,7 @@ async def foo(msg: Message):
     print(msg.content)
 
 
-bot.client.register(MessageTypes.IMAGE, foo)
+bot.client.register(MessageTypes.IMG, foo)
 ```
 this snippet register a handler for image message to the bot
 
