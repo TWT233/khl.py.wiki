@@ -25,4 +25,4 @@ async def bar(cmd: Command, e: Exceptions.Handler.RuleNotPassed, m: Message):
 
 this snippet handles `RuleNotPassed` exception, raised when some given rules not passed
 
-for more exception, please turn to [`khl.command.Exceptions`](https://github.com/TWT233/khl.py/blob/main/khl/command/exception.py)
+for more built-in exception types, please turn to [`khl.command.Exceptions`](https://github.com/TWT233/khl.py/blob/main/khl/command/exception.py)
